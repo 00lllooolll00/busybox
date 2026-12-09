@@ -9,3 +9,8 @@ install:
 
 clean:
     make clean
+
+menuconfig:
+    make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- menuconfig
+    
+rebuild:clean config build
