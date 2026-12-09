@@ -1,5 +1,5 @@
 config:
-    make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- defconfig
+    make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- alientek_imx6ull_emmc_defconfig
 
 build:
     make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -j{{num_cpus()}}
